@@ -1,1 +1,2 @@
-# Sign-to-speech
+# SignLanguageDetectionUsingML
+SignLanguageDetectionUsingML
